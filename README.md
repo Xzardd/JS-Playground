@@ -30,3 +30,6 @@ The goal is to build a strong understanding of **JavaScript fundamentals, proble
 - Closures
 - `this` keyword
 
+
+This repo is currently on hold due to other projects....
+
